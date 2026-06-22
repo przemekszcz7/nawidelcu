@@ -382,6 +382,14 @@
       overflow: hidden;
     }
 
+    @media (max-width: 768px) {
+      .hero-section {
+        height: auto;
+        min-height: 100vh;
+        padding: 120px 0 100px 0;
+      }
+    }
+
     .hero-bg {
       position: absolute;
       top: 0;
@@ -419,6 +427,12 @@
       max-width: 800px;
       padding: 0 24px;
       margin-top: 50px;
+    }
+
+    @media (max-width: 768px) {
+      .hero-content {
+        margin-top: 0;
+      }
     }
 
     .hero-top-decor {
@@ -523,6 +537,26 @@
       gap: 18px;
       justify-content: center;
       flex-wrap: wrap;
+    }
+
+    @media (max-width: 575px) {
+      .hero-ctas {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+        gap: 12px;
+        padding: 0 16px;
+      }
+      .hero-ctas .btn {
+        width: 100%;
+        justify-content: center;
+        padding: 14px 20px;
+        font-size: 0.75rem;
+        letter-spacing: 0.12em;
+        box-sizing: border-box;
+      }
     }
 
     .btn {
